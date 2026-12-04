@@ -1,5 +1,9 @@
 # ESPECTRA — Multi-View Spectral Carcass Quality
 
+<p align="center"><img src="frontend/src/assets/brand/espectra-mark-dark.svg" alt="ESPECTRA logo" width="96"></p>
+
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](LICENSE)
+
 ESPECTRA is a Wails desktop-interface prototype for a robotic inspection station
 concept. It explores combining RGB, near-infrared (NIR), and multi-spectral
 imaging (MSI) to estimate ordinal carcass fat-finish classes.
