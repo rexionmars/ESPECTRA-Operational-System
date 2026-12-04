@@ -71,7 +71,7 @@ func New(signer *cert.Signer, emit func(string, any)) *Simulator {
 	}
 	s.station = domain.Station{
 		Name: "Estação 01", Line: "Linha de abate A", Shift: "Turno 02",
-		Origin: "UFPI · PAVIC · Estação 01", KeyID: signer.KeyID,
+		Origin: "ESPECTRA · Estação 01", KeyID: signer.KeyID,
 	}
 	_, s.robot.Joints = overviewPose()
 	s.robot.TCP, _ = overviewPose()

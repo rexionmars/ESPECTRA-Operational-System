@@ -118,8 +118,8 @@ illustrative: none has validated performance metrics in this prototype.
   **Excessive**—are adapted from the ordinal scale described in Brazilian
   regulation IN No. 9/2004 (MAPA). The prototype does not establish that its
   simulated predictions meet that regulation or any grading standard.
-- The carcass photographs come from the UFPI 2025 collection. The simulator
-  assigns them to records independently of the animals' actual grades.
+- The simulator uses the bundled carcass photographs and assigns them to
+  records independently of the animals' actual grades.
 - VIS images are the source for the demonstration. NIR and MSI appearances and
   spectral readings are simulated from VIS; they are not measurements from
   physical NIR/MSI sensors.
