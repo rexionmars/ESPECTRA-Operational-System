@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "carcass00001",
+    "source": "carcass00001.png",
+    "w": 689,
+    "h": 2400,
+    "coverage": 0.6923,
+    "fatRgb": [
+      0.6903,
+      0.5944,
+      0.5146
+    ],
+    "muscleRgb": [
+      0.5465,
+      0.4013,
+      0.3534
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 517,
+        "cy": 522,
+        "halfW": 64,
+        "coverage": 0.4595
+      },
+      {
+        "id": "traseiro",
+        "cx": 317,
+        "cy": 815,
+        "halfW": 239,
+        "coverage": 0.5272
+      },
+      {
+        "id": "lombo",
+        "cx": 310.5,
+        "cy": 1132,
+        "halfW": 183.5,
+        "coverage": 0.7411
+      },
+      {
+        "id": "costela",
+        "cx": 308.5,
+        "cy": 1448,
+        "halfW": 209.5,
+        "coverage": 0.9056
+      },
+      {
+        "id": "paleta",
+        "cx": 287,
+        "cy": 1764,
+        "halfW": 144,
+        "coverage": 0.7694
+      }
+    ]
+  },
+  {
+    "id": "carcass00002",
+    "source": "carcass00002.png",
+    "w": 700,
+    "h": 2400,
+    "coverage": 0.6912,
+    "fatRgb": [
+      0.6848,
+      0.591,
+      0.5092
+    ],
+    "muscleRgb": [
+      0.5395,
+      0.3998,
+      0.3508
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 530,
+        "cy": 510,
+        "halfW": 59,
+        "coverage": 0.4272
+      },
+      {
+        "id": "traseiro",
+        "cx": 445.5,
+        "cy": 806,
+        "halfW": 120.5,
+        "coverage": 0.4985
+      },
+      {
+        "id": "lombo",
+        "cx": 315,
+        "cy": 1124,
+        "halfW": 184,
+        "coverage": 0.7443
+      },
+      {
+        "id": "costela",
+        "cx": 312,
+        "cy": 1442,
+        "halfW": 212,
+        "coverage": 0.9089
+      },
+      {
+        "id": "paleta",
+        "cx": 291,
+        "cy": 1760,
+        "halfW": 142,
+        "coverage": 0.7837
+      }
+    ]
+  },
+  {
+    "id": "carcass00003",
+    "source": "carcass00003.png",
+    "w": 697,
+    "h": 2400,
+    "coverage": 0.6219,
+    "fatRgb": [
+      0.5983,
+      0.4985,
+      0.4531
+    ],
+    "muscleRgb": [
+      0.4336,
+      0.3016,
+      0.2869
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 498,
+        "cy": 522,
+        "halfW": 76,
+        "coverage": 0.4635
+      },
+      {
+        "id": "traseiro",
+        "cx": 328.5,
+        "cy": 816,
+        "halfW": 228.5,
+        "coverage": 0.5606
+      },
+      {
+        "id": "lombo",
+        "cx": 317,
+        "cy": 1132,
+        "halfW": 199,
+        "coverage": 0.7391
+      },
+      {
+        "id": "costela",
+        "cx": 343.5,
+        "cy": 1449,
+        "halfW": 208.5,
+        "coverage": 0.8534
+      },
+      {
+        "id": "paleta",
+        "cx": 317.5,
+        "cy": 1765,
+        "halfW": 148.5,
+        "coverage": 0.8918
+      }
+    ]
+  },
+  {
+    "id": "carcass00004",
+    "source": "carcass00004.png",
+    "w": 694,
+    "h": 2400,
+    "coverage": 0.6167,
+    "fatRgb": [
+      0.5935,
+      0.4941,
+      0.4496
+    ],
+    "muscleRgb": [
+      0.4276,
+      0.2976,
+      0.2829
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 494,
+        "cy": 522,
+        "halfW": 76,
+        "coverage": 0.4616
+      },
+      {
+        "id": "traseiro",
+        "cx": 324,
+        "cy": 815,
+        "halfW": 227,
+        "coverage": 0.5583
+      },
+      {
+        "id": "lombo",
+        "cx": 313,
+        "cy": 1132,
+        "halfW": 199,
+        "coverage": 0.7381
+      },
+      {
+        "id": "costela",
+        "cx": 337.5,
+        "cy": 1448,
+        "halfW": 208.5,
+        "coverage": 0.8514
+      },
+      {
+        "id": "paleta",
+        "cx": 311.5,
+        "cy": 1764,
+        "halfW": 148.5,
+        "coverage": 0.8617
+      }
+    ]
+  },
+  {
+    "id": "carcass00006",
+    "source": "carcass00006.png",
+    "w": 760,
+    "h": 2400,
+    "coverage": 0.1948,
+    "fatRgb": [
+      0.5763,
+      0.4731,
+      0.4172
+    ],
+    "muscleRgb": [
+      0.4865,
+      0.3436,
+      0.3065
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 156,
+        "cy": 526,
+        "halfW": 74,
+        "coverage": 0.1346
+      },
+      {
+        "id": "traseiro",
+        "cx": 367,
+        "cy": 830,
+        "halfW": 269,
+        "coverage": 0.0786
+      },
+      {
+        "id": "lombo",
+        "cx": 371,
+        "cy": 1157,
+        "halfW": 215,
+        "coverage": 0.1984
+      },
+      {
+        "id": "costela",
+        "cx": 356.5,
+        "cy": 1485,
+        "halfW": 242.5,
+        "coverage": 0.3884
+      },
+      {
+        "id": "paleta",
+        "cx": 353.5,
+        "cy": 1812,
+        "halfW": 158.5,
+        "coverage": 0.2187
+      }
+    ]
+  },
+  {
+    "id": "carcass00007",
+    "source": "carcass00007.png",
+    "w": 664,
+    "h": 2400,
+    "coverage": 0.1355,
+    "fatRgb": [
+      0.5734,
+      0.4712,
+      0.426
+    ],
+    "muscleRgb": [
+      0.5151,
+      0.3488,
+      0.3152
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 531,
+        "cy": 522,
+        "halfW": 48,
+        "coverage": 0.2555
+      },
+      {
+        "id": "traseiro",
+        "cx": 351,
+        "cy": 815,
+        "halfW": 226,
+        "coverage": 0.1326
+      },
+      {
+        "id": "lombo",
+        "cx": 309,
+        "cy": 1132,
+        "halfW": 181,
+        "coverage": 0.0672
+      },
+      {
+        "id": "costela",
+        "cx": 302.5,
+        "cy": 1448,
+        "halfW": 196.5,
+        "coverage": 0.1849
+      },
+      {
+        "id": "paleta",
+        "cx": 283,
+        "cy": 1764,
+        "halfW": 137,
+        "coverage": 0.0796
+      }
+    ]
+  },
+  {
+    "id": "carcass00008",
+    "source": "carcass00008.png",
+    "w": 630,
+    "h": 2400,
+    "coverage": 0.5582,
+    "fatRgb": [
+      0.6772,
+      0.5641,
+      0.5097
+    ],
+    "muscleRgb": [
+      0.5475,
+      0.3909,
+      0.3558
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 162,
+        "cy": 473,
+        "halfW": 48,
+        "coverage": 0.416
+      },
+      {
+        "id": "traseiro",
+        "cx": 338,
+        "cy": 780,
+        "halfW": 198,
+        "coverage": 0.4058
+      },
+      {
+        "id": "lombo",
+        "cx": 346,
+        "cy": 1110,
+        "halfW": 169,
+        "coverage": 0.6035
+      },
+      {
+        "id": "costela",
+        "cx": 368,
+        "cy": 1440,
+        "halfW": 172,
+        "coverage": 0.8566
+      },
+      {
+        "id": "paleta",
+        "cx": 371,
+        "cy": 1770,
+        "halfW": 125,
+        "coverage": 0.8056
+      }
+    ]
+  },
+  {
+    "id": "carcass00011",
+    "source": "carcass00011.png",
+    "w": 694,
+    "h": 2400,
+    "coverage": 0.5128,
+    "fatRgb": [
+      0.4769,
+      0.4051,
+      0.3648
+    ],
+    "muscleRgb": [
+      0.3457,
+      0.2489,
+      0.2214
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 536,
+        "cy": 468,
+        "halfW": 64,
+        "coverage": 0.1858
+      },
+      {
+        "id": "traseiro",
+        "cx": 360,
+        "cy": 770,
+        "halfW": 227,
+        "coverage": 0.2711
+      },
+      {
+        "id": "lombo",
+        "cx": 372.5,
+        "cy": 1095,
+        "halfW": 181.5,
+        "coverage": 0.5373
+      },
+      {
+        "id": "costela",
+        "cx": 381,
+        "cy": 1421,
+        "halfW": 198,
+        "coverage": 0.8985
+      },
+      {
+        "id": "paleta",
+        "cx": 383,
+        "cy": 1746,
+        "halfW": 140,
+        "coverage": 0.8116
+      }
+    ]
+  },
+  {
+    "id": "carcass00012",
+    "source": "carcass00012.png",
+    "w": 658,
+    "h": 2400,
+    "coverage": 0.8621,
+    "fatRgb": [
+      0.736,
+      0.6534,
+      0.6117
+    ],
+    "muscleRgb": [
+      0.6637,
+      0.5615,
+      0.5385
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 152.5,
+        "cy": 496,
+        "halfW": 72.5,
+        "coverage": 0.6916
+      },
+      {
+        "id": "traseiro",
+        "cx": 336.5,
+        "cy": 805,
+        "halfW": 235.5,
+        "coverage": 0.8542
+      },
+      {
+        "id": "lombo",
+        "cx": 335.5,
+        "cy": 1138,
+        "halfW": 187.5,
+        "coverage": 0.9494
+      },
+      {
+        "id": "costela",
+        "cx": 340.5,
+        "cy": 1470,
+        "halfW": 202.5,
+        "coverage": 0.9514
+      },
+      {
+        "id": "paleta",
+        "cx": 334,
+        "cy": 1803,
+        "halfW": 144,
+        "coverage": 0.8051
+      }
+    ]
+  },
+  {
+    "id": "carcass00013",
+    "source": "carcass00013.png",
+    "w": 669,
+    "h": 2400,
+    "coverage": 0.6896,
+    "fatRgb": [
+      0.5777,
+      0.5099,
+      0.4808
+    ],
+    "muscleRgb": [
+      0.484,
+      0.4031,
+      0.3946
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 534,
+        "cy": 487,
+        "halfW": 28,
+        "coverage": 0.6772
+      },
+      {
+        "id": "traseiro",
+        "cx": 470,
+        "cy": 786,
+        "halfW": 101,
+        "coverage": 0.6168
+      },
+      {
+        "id": "lombo",
+        "cx": 334.5,
+        "cy": 1108,
+        "halfW": 196.5,
+        "coverage": 0.6618
+      },
+      {
+        "id": "costela",
+        "cx": 342.5,
+        "cy": 1431,
+        "halfW": 195.5,
+        "coverage": 0.8603
+      },
+      {
+        "id": "paleta",
+        "cx": 348,
+        "cy": 1753,
+        "halfW": 135,
+        "coverage": 0.9201
+      }
+    ]
+  },
+  {
+    "id": "carcass00014",
+    "source": "carcass00014.png",
+    "w": 614,
+    "h": 2400,
+    "coverage": 0.7767,
+    "fatRgb": [
+      0.6298,
+      0.5492,
+      0.5142
+    ],
+    "muscleRgb": [
+      0.5413,
+      0.4473,
+      0.4293
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 492.5,
+        "cy": 535,
+        "halfW": 46.5,
+        "coverage": 0.7061
+      },
+      {
+        "id": "traseiro",
+        "cx": 320.5,
+        "cy": 835,
+        "halfW": 204.5,
+        "coverage": 0.7027
+      },
+      {
+        "id": "lombo",
+        "cx": 330.5,
+        "cy": 1157,
+        "halfW": 167.5,
+        "coverage": 0.7906
+      },
+      {
+        "id": "costela",
+        "cx": 346.5,
+        "cy": 1479,
+        "halfW": 178.5,
+        "coverage": 0.8524
+      },
+      {
+        "id": "paleta",
+        "cx": 365.5,
+        "cy": 1802,
+        "halfW": 114.5,
+        "coverage": 0.8377
+      }
+    ]
+  },
+  {
+    "id": "carcass00015",
+    "source": "carcass00015.png",
+    "w": 726,
+    "h": 2400,
+    "coverage": 0.6247,
+    "fatRgb": [
+      0.6097,
+      0.5346,
+      0.5208
+    ],
+    "muscleRgb": [
+      0.5695,
+      0.495,
+      0.4933
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 147.5,
+        "cy": 545,
+        "halfW": 36.5,
+        "coverage": 0.6673
+      },
+      {
+        "id": "traseiro",
+        "cx": 346,
+        "cy": 838,
+        "halfW": 206,
+        "coverage": 0.6306
+      },
+      {
+        "id": "lombo",
+        "cx": 347.5,
+        "cy": 1154,
+        "halfW": 164.5,
+        "coverage": 0.6036
+      },
+      {
+        "id": "costela",
+        "cx": 354,
+        "cy": 1470,
+        "halfW": 164,
+        "coverage": 0.5319
+      },
+      {
+        "id": "paleta",
+        "cx": 342,
+        "cy": 1786,
+        "halfW": 115,
+        "coverage": 0.7242
+      }
+    ]
+  },
+  {
+    "id": "carcass00016",
+    "source": "carcass00016.png",
+    "w": 773,
+    "h": 2400,
+    "coverage": 0.688,
+    "fatRgb": [
+      0.57,
+      0.4925,
+      0.4756
+    ],
+    "muscleRgb": [
+      0.4595,
+      0.3576,
+      0.3457
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 583,
+        "cy": 476,
+        "halfW": 56,
+        "coverage": 0.6078
+      },
+      {
+        "id": "traseiro",
+        "cx": 399,
+        "cy": 784,
+        "halfW": 242,
+        "coverage": 0.5057
+      },
+      {
+        "id": "lombo",
+        "cx": 414,
+        "cy": 1116,
+        "halfW": 187,
+        "coverage": 0.7592
+      },
+      {
+        "id": "costela",
+        "cx": 437.5,
+        "cy": 1448,
+        "halfW": 199.5,
+        "coverage": 0.7985
+      },
+      {
+        "id": "paleta",
+        "cx": 439.5,
+        "cy": 1780,
+        "halfW": 138.5,
+        "coverage": 0.9691
+      }
+    ]
+  },
+  {
+    "id": "carcass00017",
+    "source": "carcass00017.png",
+    "w": 645,
+    "h": 2400,
+    "coverage": 0.6962,
+    "fatRgb": [
+      0.6043,
+      0.5261,
+      0.4866
+    ],
+    "muscleRgb": [
+      0.4805,
+      0.3398,
+      0.315
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 135.5,
+        "cy": 485,
+        "halfW": 32.5,
+        "coverage": 0.6512
+      },
+      {
+        "id": "traseiro",
+        "cx": 327.5,
+        "cy": 784,
+        "halfW": 213.5,
+        "coverage": 0.5969
+      },
+      {
+        "id": "lombo",
+        "cx": 329.5,
+        "cy": 1106,
+        "halfW": 187.5,
+        "coverage": 0.8654
+      },
+      {
+        "id": "costela",
+        "cx": 331.5,
+        "cy": 1429,
+        "halfW": 188.5,
+        "coverage": 0.9716
+      },
+      {
+        "id": "paleta",
+        "cx": 335,
+        "cy": 1751,
+        "halfW": 134,
+        "coverage": 0.6434
+      }
+    ]
+  },
+  {
+    "id": "carcass00018",
+    "source": "carcass00018.png",
+    "w": 632,
+    "h": 2400,
+    "coverage": 0.6055,
+    "fatRgb": [
+      0.6954,
+      0.6043,
+      0.591
+    ],
+    "muscleRgb": [
+      0.6473,
+      0.5165,
+      0.5156
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 490.5,
+        "cy": 484,
+        "halfW": 42.5,
+        "coverage": 0.3856
+      },
+      {
+        "id": "traseiro",
+        "cx": 326,
+        "cy": 783,
+        "halfW": 218,
+        "coverage": 0.5869
+      },
+      {
+        "id": "lombo",
+        "cx": 324,
+        "cy": 1106,
+        "halfW": 181,
+        "coverage": 0.6779
+      },
+      {
+        "id": "costela",
+        "cx": 346,
+        "cy": 1428,
+        "halfW": 216,
+        "coverage": 0.6419
+      },
+      {
+        "id": "paleta",
+        "cx": 345.5,
+        "cy": 1751,
+        "halfW": 128.5,
+        "coverage": 0.7955
+      }
+    ]
+  },
+  {
+    "id": "carcass00019",
+    "source": "carcass00019.png",
+    "w": 556,
+    "h": 2400,
+    "coverage": 0.5482,
+    "fatRgb": [
+      0.6363,
+      0.5876,
+      0.5684
+    ],
+    "muscleRgb": [
+      0.594,
+      0.5484,
+      0.5463
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 402.5,
+        "cy": 537,
+        "halfW": 55.5,
+        "coverage": 0.5343
+      },
+      {
+        "id": "traseiro",
+        "cx": 278,
+        "cy": 839,
+        "halfW": 207,
+        "coverage": 0.5747
+      },
+      {
+        "id": "lombo",
+        "cx": 277,
+        "cy": 1165,
+        "halfW": 168,
+        "coverage": 0.5917
+      },
+      {
+        "id": "costela",
+        "cx": 281,
+        "cy": 1490,
+        "halfW": 191,
+        "coverage": 0.5315
+      },
+      {
+        "id": "paleta",
+        "cx": 291.5,
+        "cy": 1816,
+        "halfW": 135.5,
+        "coverage": 0.5781
+      }
+    ]
+  },
+  {
+    "id": "carcass00020",
+    "source": "carcass00020.png",
+    "w": 647,
+    "h": 2400,
+    "coverage": 0.6007,
+    "fatRgb": [
+      0.5423,
+      0.4798,
+      0.4553
+    ],
+    "muscleRgb": [
+      0.4166,
+      0.2917,
+      0.2747
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 503.5,
+        "cy": 515,
+        "halfW": 37.5,
+        "coverage": 0.2975
+      },
+      {
+        "id": "traseiro",
+        "cx": 209.5,
+        "cy": 810,
+        "halfW": 97.5,
+        "coverage": 0.6001
+      },
+      {
+        "id": "lombo",
+        "cx": 310.5,
+        "cy": 1127,
+        "halfW": 169.5,
+        "coverage": 0.7943
+      },
+      {
+        "id": "costela",
+        "cx": 330,
+        "cy": 1445,
+        "halfW": 165,
+        "coverage": 0.8246
+      },
+      {
+        "id": "paleta",
+        "cx": 323,
+        "cy": 1762,
+        "halfW": 107,
+        "coverage": 0.6313
+      }
+    ]
+  },
+  {
+    "id": "carcass00022",
+    "source": "carcass00022.png",
+    "w": 625,
+    "h": 2400,
+    "coverage": 0.5377,
+    "fatRgb": [
+      0.729,
+      0.6145,
+      0.575
+    ],
+    "muscleRgb": [
+      0.6108,
+      0.3885,
+      0.3747
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 131.5,
+        "cy": 502,
+        "halfW": 33.5,
+        "coverage": 0.3606
+      },
+      {
+        "id": "traseiro",
+        "cx": 304,
+        "cy": 799,
+        "halfW": 222,
+        "coverage": 0.5078
+      },
+      {
+        "id": "lombo",
+        "cx": 312.5,
+        "cy": 1118,
+        "halfW": 168.5,
+        "coverage": 0.4842
+      },
+      {
+        "id": "costela",
+        "cx": 319.5,
+        "cy": 1437,
+        "halfW": 187.5,
+        "coverage": 0.7792
+      },
+      {
+        "id": "paleta",
+        "cx": 318.5,
+        "cy": 1757,
+        "halfW": 126.5,
+        "coverage": 0.8464
+      }
+    ]
+  },
+  {
+    "id": "carcass00023",
+    "source": "carcass00023.png",
+    "w": 673,
+    "h": 2400,
+    "coverage": 0.6372,
+    "fatRgb": [
+      0.5995,
+      0.5114,
+      0.4872
+    ],
+    "muscleRgb": [
+      0.4451,
+      0.3184,
+      0.3015
+    ],
+    "regions": [
+      {
+        "id": "coxao",
+        "cx": 154,
+        "cy": 503,
+        "halfW": 45,
+        "coverage": 0.5824
+      },
+      {
+        "id": "traseiro",
+        "cx": 338.5,
+        "cy": 811,
+        "halfW": 213.5,
+        "coverage": 0.3854
+      },
+      {
+        "id": "lombo",
+        "cx": 325,
+        "cy": 1142,
+        "halfW": 182,
+        "coverage": 0.7627
+      },
+      {
+        "id": "costela",
+        "cx": 327,
+        "cy": 1474,
+        "halfW": 199,
+        "coverage": 0.856
+      },
+      {
+        "id": "paleta",
+        "cx": 339.5,
+        "cy": 1805,
+        "halfW": 127.5,
+        "coverage": 0.7878
+      }
+    ]
+  }
+]

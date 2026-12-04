@@ -1,0 +1,97 @@
+:root {
+  color-scheme: dark;
+
+  --bg: #0e0e10;
+  --panel: #151518;
+  --panel-2: #1b1b1f;
+  --panel-3: #222227;
+  --line: #2a2a30;
+  --line-strong: #3b3b43;
+  --line-soft: #202025;
+
+  --text: #e9e9eb;
+  --text-2: #a3a3aa;
+  --text-3: #6d6d76;
+
+  --accent: #5cf08e;
+  --accent-ink: #0b2415;
+  --accent-dim: rgba(92, 240, 142, 0.14);
+  --accent-line: rgba(92, 240, 142, 0.45);
+
+  --warn: #f5b83d;
+  --warn-dim: rgba(245, 184, 61, 0.14);
+  --danger: #ff5d52;
+  --danger-dim: rgba(255, 93, 82, 0.14);
+  --info: #7cc4ff;
+
+  /* Escala ordinal de acabamento (IN 9/2004): músculo → gordura.
+     Luminosidade monotônica; sempre exibida com o número da classe. */
+  --c1: #b8372f;
+  --c2: #d9623f;
+  --c3: #e8914f;
+  --c4: #efbd62;
+  --c5: #f6ecd0;
+
+  --c1-ink: #fff;
+  --c2-ink: #1a0f0a;
+  --c3-ink: #1a0f0a;
+  --c4-ink: #1a0f0a;
+  --c5-ink: #1a0f0a;
+
+  --muscle: #d65a3a;
+  --fat: #f0c25a;
+
+  --font-sans: 'Inter Variable', 'Inter', -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, monospace;
+
+  --r-sm: 4px;
+  --r-md: 8px;
+  --r-lg: 12px;
+
+  --topbar-h: 48px;
+  --statusbar-h: 28px;
+  --sidebar-w: 74px;
+}
+
+/* Tema claro. A rampa ordinal é sequencial e monotônica: pouca gordura =
+   claro, muita gordura = escuro (mais contraste com o fundo, como no escuro). */
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #f2f2ef;
+  --panel: #ffffff;
+  --panel-2: #f6f6f3;
+  --panel-3: #e9e9e5;
+  --line: #e0e0db;
+  --line-strong: #c9c9c3;
+  --line-soft: #ededea;
+
+  --text: #17171a;
+  --text-2: #52525a;
+  --text-3: #85858d;
+
+  --accent: #12a150;
+  --accent-ink: #ffffff;
+  --accent-dim: rgba(18, 161, 80, 0.1);
+  --accent-line: rgba(18, 161, 80, 0.45);
+
+  --warn: #b7791f;
+  --warn-dim: rgba(183, 121, 31, 0.1);
+  --danger: #d4382c;
+  --danger-dim: rgba(212, 56, 44, 0.08);
+  --info: #2f7fd1;
+
+  --c1: #f5c28f;
+  --c2: #e8904f;
+  --c3: #c9642a;
+  --c4: #94421a;
+  --c5: #5a250c;
+  --c1-ink: #3a1a08;
+  --c2-ink: #2a1206;
+  --c3-ink: #fff;
+  --c4-ink: #fff;
+  --c5-ink: #fff;
+
+  --muscle: #c9472b;
+  --fat: #b8871f;
+}
